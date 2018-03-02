@@ -1,0 +1,1 @@
+i want use thin project in my python script but when i use ctypes load x64dll and call dll function it rase an error.how i fix it ?,thanks
